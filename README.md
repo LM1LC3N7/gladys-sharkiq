@@ -107,6 +107,4 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 ## License
 
 Apache-2.0 (see [LICENSE](LICENSE)); the ported logic is MIT (sharkiq), see
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Shark, Shark IQ and
-SharkClean are trademarks of SharkNinja; this project is not affiliated with
-SharkNinja.
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Shark, Shark IQ, SharkClean and their logos are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by SharkNinja.

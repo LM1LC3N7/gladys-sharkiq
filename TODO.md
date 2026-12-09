@@ -214,3 +214,4 @@ up to date at the end of every milestone.
   manifest and the `docker_image` tag: the one-time exception (the template's
   1.0.0 had to be replaced); the first patch release gives 0.1.1.
 - **LICENSE**: the standard Apache-2.0 text, no personal name.
+- Logo (2026-12-09): none, sharkclean.com and sharkninja.com answer 403 to a plain request (blocked page = unreadable, no logo, no brand rules, no owner readable): marks attributed to "their respective owner", SharkNinja (earlier wording) kept only in the non-affiliation sentence.

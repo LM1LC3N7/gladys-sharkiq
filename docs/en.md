@@ -140,5 +140,4 @@ token: without the password, and never twice within a minute.
   the Ayla API, the properties and the commands are ported to JavaScript. See
   `THIRD_PARTY_NOTICES.md`.
 
-Shark, Shark IQ and SharkClean are trademarks of SharkNinja; this project is
-not affiliated with SharkNinja.
+Shark, Shark IQ, SharkClean and their logos are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by SharkNinja.

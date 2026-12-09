@@ -147,5 +147,4 @@ minute.
   connexion, l'API Ayla, les propriétés et les commandes sont portées en
   JavaScript. Voir `THIRD_PARTY_NOTICES.md`.
 
-Shark, Shark IQ et SharkClean sont des marques de SharkNinja ; ce projet est
-sans lien avec SharkNinja.
+Shark, Shark IQ, SharkClean et leurs logos sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec SharkNinja ni approuvée par SharkNinja.

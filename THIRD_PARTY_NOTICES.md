@@ -47,5 +47,5 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-Shark, Shark IQ and SharkClean are trademarks of SharkNinja; Ayla Networks is
-a trademark of its owner. This project is not affiliated with them.
+Shark, Shark IQ, SharkClean and their logos are trademarks of their respective owner; Ayla Networks is
+a trademark of its owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by SharkNinja or Ayla Networks.
